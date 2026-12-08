@@ -2,7 +2,8 @@
   "owner": "Enrique Alejandro Giottonini Herrera",
   "profiles": {
     "credly": "https://www.credly.com/users/enrique-alejandro-giottonini-herrera.ba71ec2d/badges",
-    "github": "https://github.com/enriquegiottonini"
+    "github": "https://github.com/enriquegiottonini",
+    "linkedin": "https://www.linkedin.com/in/egiotto/"
   },
   "topics": [
     "Machine Learning",
@@ -48,6 +49,14 @@
       "issued": "2026-08-21",
       "url": "https://www.credly.com/badges/ce83aacf-bb3a-4dcc-820e-b415aaf86c7a",
       "image": "badges/aws-aws-academy-graduate-cloud-foundations.png"
+    },
+    {
+      "name": "Academy Accreditation – Databricks Fundamentals",
+      "issuer": "Databricks",
+      "type": "training",
+      "issued": "2026-08-13",
+      "credential_id": "191449132",
+      "url": "https://credentials.databricks.com/c0b140cd-142b-46bc-8724-c23a70bb3878"
     },
     {
       "name": "Building Agentic AI Applications with Large Language Models",
