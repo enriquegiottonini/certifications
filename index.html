@@ -30,7 +30,7 @@
 <main id="main"></main>
 
 <script>
-fetch("certs.json").then(r => r.json()).then(data => {
+fetch("certs.json", { cache: "no-cache" }).then(r => r.json()).then(data => {
   const all = data.credentials;
   const main = document.getElementById("main");
   document.getElementById("owner").textContent = data.owner;
