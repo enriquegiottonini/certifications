@@ -1,0 +1,435 @@
+{
+  "owner": "Enrique Alejandro Giottonini Herrera",
+  "updated": "2026-12-07",
+  "profiles": {
+    "credly": "https://www.credly.com/users/enrique-alejandro-giottonini-herrera.ba71ec2d/badges",
+    "github": "https://github.com/enriquegiottonini"
+  },
+  "topics": [
+    "Machine Learning",
+    "Deep Learning & Computer Vision",
+    "Data Wrangling & Analysis",
+    "Data Visualization",
+    "Data Engineering & MLOps"
+  ],
+  "notes": {
+    "datacamp_courses": "DataCamp does not show completion dates for courses; 'order' is DataCamp's most-recent-first order (1 = newest)."
+  },
+  "credentials": [
+    {
+      "name": "AWS Certified Machine Learning Engineer – Associate",
+      "issuer": "AWS",
+      "type": "certification",
+      "issued": "2026-07-02",
+      "expires": "2029-07-02",
+      "url": "https://www.credly.com/badges/11e9df32-e356-42d8-8d84-926015f099b9",
+      "featured": true
+    },
+    {
+      "name": "AWS Certified Developer – Associate",
+      "issuer": "AWS",
+      "type": "certification",
+      "issued": "2024-07-05",
+      "expires": "2027-07-05",
+      "url": "https://www.credly.com/badges/e8c108e6-f890-4e25-876f-610c32b6992a",
+      "featured": true
+    },
+    {
+      "name": "AWS Academy Graduate – Data Engineering",
+      "issuer": "AWS",
+      "type": "training",
+      "issued": "2026-10-11",
+      "url": "https://www.credly.com/badges/17b21e94-0319-4794-aabc-1a902dba658c"
+    },
+    {
+      "name": "AWS Academy Graduate – Cloud Foundations",
+      "issuer": "AWS",
+      "type": "training",
+      "issued": "2026-08-21",
+      "url": "https://www.credly.com/badges/ce83aacf-bb3a-4dcc-820e-b415aaf86c7a"
+    },
+    {
+      "name": "Building Agentic AI Applications with Large Language Models",
+      "issuer": "NVIDIA",
+      "type": "training",
+      "issued": "2026-11-06",
+      "credential_id": "XjiOvzebSQm1fS1kDsBW9A",
+      "url": "https://learn.nvidia.com/certificates?id=XjiOvzebSQm1fS1kDsBW9A"
+    },
+    {
+      "name": "Getting Started with Deep Learning",
+      "issuer": "NVIDIA",
+      "type": "training",
+      "issued": "2022-12-26",
+      "credential_id": "3gUOFry1RbOKuvXkzuxULQ",
+      "url": "https://learn.nvidia.com/certificates?id=3gUOFry1RbOKuvXkzuxULQ"
+    },
+    {
+      "name": "Generative AI: Prompt Engineering",
+      "issuer": "Coursera",
+      "type": "course",
+      "issued": "2025-12-11",
+      "url": "https://www.credly.com/badges/3454581b-62d4-4fb3-a2df-c900230aac56"
+    },
+    {
+      "name": "Deep Learning Essentials with Keras",
+      "issuer": "edX",
+      "type": "course",
+      "issued": "2023-01-31",
+      "url": "https://www.credly.com/badges/69448cbe-b0ab-42e1-89c9-e9dae8f92f89"
+    },
+    {
+      "name": "Machine Learning Scientist with Python",
+      "issuer": "DataCamp",
+      "type": "track",
+      "track_kind": "career track",
+      "issued": "2023-11-28",
+      "url": "https://www.datacamp.com/statement-of-accomplishment/track/7c187ae3dea86a7ee69121da6dc4c96eb7241644",
+      "featured": true
+    },
+    {
+      "name": "Data Visualization in Python",
+      "issuer": "DataCamp",
+      "type": "track",
+      "track_kind": "skill track",
+      "issued": "2026-09-12",
+      "url": "https://www.datacamp.com/statement-of-accomplishment/track/f81e4d8ec871f9bcdf91fe7fb2a06500d4b266c1"
+    },
+    {
+      "name": "Importing & Cleaning Data in Python",
+      "issuer": "DataCamp",
+      "type": "track",
+      "track_kind": "skill track",
+      "issued": "2026-08-25",
+      "url": "https://www.datacamp.com/statement-of-accomplishment/track/183420ef4908bd13aa3133e86a10c096dbd46379"
+    },
+    {
+      "name": "Python Fundamentals",
+      "issuer": "DataCamp",
+      "type": "track",
+      "track_kind": "skill track",
+      "issued": "2023-08-26",
+      "url": "https://www.datacamp.com/statement-of-accomplishment/track/5bf6c65a1e539401514e8d534c36cf0d03c4b53e"
+    },
+    {
+      "name": "Introduction to MongoDB in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 1,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/6a8a9d5473e17aa343bbd751af28c768838dfe69",
+      "topic": "Data Engineering & MLOps"
+    },
+    {
+      "name": "Introduction to Relational Databases in SQL",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 2,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/dd1c88af3da82b70f0aa2c5c604345898c48544b",
+      "topic": "Data Engineering & MLOps"
+    },
+    {
+      "name": "Intermediate Docker",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 3,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/61179ee5d72f3d322963bd34c07d559cf62e6d57",
+      "topic": "Data Engineering & MLOps"
+    },
+    {
+      "name": "Introduction to Docker",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 4,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/b0a48ed0a1f320e9ffc16571c13dad8d7c03ad85",
+      "topic": "Data Engineering & MLOps"
+    },
+    {
+      "name": "Visualizing Geospatial Data in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 5,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/426baf848ada54322f090aa526d1c9dba8045138",
+      "topic": "Data Visualization"
+    },
+    {
+      "name": "Improving Your Data Visualizations in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 6,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/aaab3cea80360709892c12b25d5110d55545f49c",
+      "topic": "Data Visualization"
+    },
+    {
+      "name": "Introduction to Data Visualization with Seaborn",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 7,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/b59c4dedc41f3d4df4f8c1bb5ee2f50b3d15aeba",
+      "topic": "Data Visualization"
+    },
+    {
+      "name": "Introduction to Data Visualization with Matplotlib",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 8,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/9d8abd3c50f302b1a2ecdfd777fe9a731d0770fc",
+      "topic": "Data Visualization"
+    },
+    {
+      "name": "Exploratory Data Analysis in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 9,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/a77fbcb0c70ccc609f9acfb16ce7087766f6502a",
+      "topic": "Data Wrangling & Analysis"
+    },
+    {
+      "name": "Reshaping Data with pandas",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 10,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/8c92a6f9d91137d85625a07cc14980a789ba03f2",
+      "topic": "Data Wrangling & Analysis"
+    },
+    {
+      "name": "Cleaning Data in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 11,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/95f4b104d516931cdfd503d8bbe0c1e800b04357",
+      "topic": "Data Wrangling & Analysis"
+    },
+    {
+      "name": "Intermediate Importing Data in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 12,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/3f695314a26a3814f47154b29fcb05e770a88d61",
+      "topic": "Data Wrangling & Analysis"
+    },
+    {
+      "name": "Introduction to Importing Data in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 13,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/9e5bab78ad77fa8a1413391ddd0ccfce8bfae1e9",
+      "topic": "Data Wrangling & Analysis"
+    },
+    {
+      "name": "Understanding Data Science",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 14,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/883bdbce0e2fa2a12a0ad30df588023426029be4",
+      "topic": "Data Wrangling & Analysis"
+    },
+    {
+      "name": "Joining Data with pandas",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 15,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/691f68409b286a6b7816fe4496f64822d4e65e3c",
+      "topic": "Data Wrangling & Analysis"
+    },
+    {
+      "name": "Data Manipulation with pandas",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 16,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/ece1e0b18be79fe57eb6a11877517c0ebb280e4d",
+      "topic": "Data Wrangling & Analysis"
+    },
+    {
+      "name": "Machine Learning with PySpark",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 17,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/228b4335c27c867163dfb6272897788cfd38bc89",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Foundations of PySpark",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 18,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/3d97252aaebfe6e5122642162d471a3c8016717d",
+      "topic": "Data Engineering & MLOps"
+    },
+    {
+      "name": "Image Modeling with Keras",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 19,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/328c989fbefc5a7185b1ba215ac13081c87c95ee",
+      "topic": "Deep Learning & Computer Vision"
+    },
+    {
+      "name": "Advanced Deep Learning with Keras",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 20,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/d008eb4f5e7dd512d5fb0e649b34402697ffbd8e",
+      "topic": "Deep Learning & Computer Vision"
+    },
+    {
+      "name": "Introduction to Deep Learning with Keras",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 21,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/22494145b9706efccbaec4bfb3bc891f16655381",
+      "topic": "Deep Learning & Computer Vision"
+    },
+    {
+      "name": "Dimensionality Reduction in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 22,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/720a23c3334a554c1cbe3d7dfbf3b29f65ab6a47",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Cluster Analysis in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 23,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/afee635965c55a5ee62e5e049092c039a59af1e7",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Hyperparameter Tuning in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 24,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/8028285e29cc82e0b97b5e5a4f39c522c81a7a02",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Winning a Kaggle Competition in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 25,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/50224fa816e9839c976087add5b01219dff72510",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Introduction to TensorFlow in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 26,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/ca46ca815b6a6ad6be450961724b78b020382293",
+      "topic": "Deep Learning & Computer Vision"
+    },
+    {
+      "name": "Introduction to Deep Learning in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 27,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/8f8a081cd63665dac6cbf1107d322b1704beccfe",
+      "topic": "Deep Learning & Computer Vision"
+    },
+    {
+      "name": "Introduction to MLflow",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 28,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/5d99d2ab87385818e80efc8ef6361d69be7756d5",
+      "topic": "Data Engineering & MLOps"
+    },
+    {
+      "name": "Extreme Gradient Boosting with XGBoost",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 29,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/e8d6b939ffb03ffed7cf12efd518f4e06f55e188",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Machine Learning with Tree-Based Models in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 30,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/546b957695f8ff2d8b17f2847f1c89900ffe7931",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Feature Engineering for NLP in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 31,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/e864a683f86247e72cca788cf48a773642e07fb3",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Unsupervised Learning in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 32,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/e4c0e5b49577642a008868b5608f8633abe0e14d",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Machine Learning for Time Series Data in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 33,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/72084a5f3d944f744e6a3e296d428d55c4f05771",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Image Processing in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 34,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/5fd007acf66c19e01144cc13b419594dd582e8d9",
+      "topic": "Deep Learning & Computer Vision"
+    },
+    {
+      "name": "Model Validation in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 35,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/3e88950aadbf72ee046c207ae1174df918a77be8",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Feature Engineering for Machine Learning in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 36,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/ec2b8ccef634d6115f3c5524b2df476c70f6b52b",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Preprocessing for Machine Learning in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 37,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/f9a4b23d26820c70d3c87e389459792a125319aa",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Linear Classifiers in Python",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 38,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/980d462d9cb11378745845dc4ae62dbb18ec57e2",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Supervised Learning with scikit-learn",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 39,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/10d72cabf17074db40b4867cdc6357ad7d98f0aa",
+      "topic": "Machine Learning"
+    },
+    {
+      "name": "Understanding Machine Learning",
+      "issuer": "DataCamp",
+      "type": "course",
+      "order": 40,
+      "url": "https://www.datacamp.com/statement-of-accomplishment/course/c56a27d37d609d6222ca1f7c2adfc5348b82ed26",
+      "topic": "Machine Learning"
+    }
+  ]
+}
