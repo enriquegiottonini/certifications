@@ -3,286 +3,71 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Enrique Giottonini · Certifications</title>
-<meta name="description" content="Verified certifications and credentials of Enrique Alejandro Giottonini Herrera: AWS, NVIDIA, DataCamp, Coursera and edX.">
+<title>Certifications</title>
 <style>
-  :root {
-    --bg: #f7f7f5; --surface: #ffffff; --ink: #16181d; --muted: #5d6370; --faint: #8b909b;
-    --line: #e3e4e8; --accent: #2457d6; --accent-ink: #ffffff; --chip: #eef0f4;
-    --aws: #e8890c; --nvidia: #5f9c00; --datacamp: #0a8f6b; --coursera: #2a64d8; --edx: #c8323a;
-    --shadow: 0 1px 2px rgba(16,24,40,.05), 0 1px 3px rgba(16,24,40,.06);
-  }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #111316; --surface: #191c21; --ink: #eceef2; --muted: #a3a9b5; --faint: #7b818d;
-      --line: #2a2e35; --accent: #7aa2ff; --accent-ink: #0d1220; --chip: #23272e;
-      --aws: #f5a33a; --nvidia: #8fd12a; --datacamp: #2fd39f; --coursera: #6f9bff; --edx: #f06a70;
-      --shadow: none;
-    }
-  }
-  * { box-sizing: border-box; }
-  html { -webkit-text-size-adjust: 100%; }
+  :root { color-scheme: light dark; }
   body {
-    margin: 0; background: var(--bg); color: var(--ink);
-    font: 16px/1.5 ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    max-width: 680px; margin: 48px auto; padding: 0 20px;
+    font: 16px/1.6 -apple-system, system-ui, "Segoe UI", Helvetica, Arial, sans-serif;
   }
+  h1 { font-size: 24px; margin: 0 0 4px; }
+  h2 { font-size: 18px; margin: 36px 0 8px; }
+  h3 { font-size: 15px; margin: 20px 0 4px; }
+  ul { padding-left: 20px; margin: 0; }
+  li { margin: 2px 0; }
+  .muted { color: GrayText; }
   a { color: inherit; }
-  .wrap { max-width: 980px; margin: 0 auto; padding: 56px 24px 72px; }
-
-  header h1 { font-size: clamp(28px, 4.5vw, 40px); line-height: 1.15; margin: 0 0 6px; letter-spacing: -0.02em; }
-  header .sub { color: var(--muted); margin: 0 0 22px; font-size: 17px; }
-  .stats { display: flex; flex-wrap: wrap; gap: 10px 28px; margin: 0 0 18px; padding: 0; list-style: none; }
-  .stats li { display: flex; align-items: baseline; gap: 8px; color: var(--muted); font-size: 14px; }
-  .stats b { color: var(--ink); font-size: 22px; font-variant-numeric: tabular-nums; }
-  .links { display: flex; flex-wrap: wrap; gap: 8px; }
-  .links a {
-    font-size: 14px; text-decoration: none; padding: 6px 12px; border-radius: 999px;
-    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
-  }
-  .links a:hover { border-color: var(--accent); color: var(--accent); }
-
-  .controls {
-    position: sticky; top: 0; z-index: 5; background: var(--bg);
-    display: flex; flex-wrap: wrap; gap: 10px; align-items: center;
-    padding: 14px 0; margin: 28px 0 8px; border-bottom: 1px solid var(--line);
-  }
-  .search {
-    flex: 1 1 240px; min-width: 0; font: inherit; font-size: 15px; color: var(--ink);
-    background: var(--surface); border: 1px solid var(--line); border-radius: 10px; padding: 9px 12px;
-  }
-  .search:focus { outline: 2px solid var(--accent); outline-offset: -1px; border-color: transparent; }
-  .chips { display: flex; flex-wrap: wrap; gap: 6px; }
-  .chip {
-    font: inherit; font-size: 13px; cursor: pointer; padding: 6px 11px; border-radius: 999px;
-    border: 1px solid transparent; background: var(--chip); color: var(--ink);
-    display: inline-flex; align-items: center; gap: 6px;
-  }
-  .chip[aria-pressed="true"] { background: var(--ink); color: var(--bg); }
-  .chip:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-
-  section { margin-top: 40px; }
-  section > h2 { font-size: 13px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); margin: 0 0 4px; font-weight: 600; }
-  section > .hint { color: var(--faint); font-size: 14px; margin: 0 0 16px; }
-
-  .dot { width: 8px; height: 8px; border-radius: 50%; display: inline-block; flex: none; background: var(--faint); }
-  .i-AWS { --c: var(--aws); } .i-NVIDIA { --c: var(--nvidia); } .i-DataCamp { --c: var(--datacamp); }
-  .i-Coursera { --c: var(--coursera); } .i-edX { --c: var(--edx); }
-  .dot[class*="i-"] { background: var(--c); }
-
-  .grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fill, minmax(280px, 1fr)); }
-  .card {
-    background: var(--surface); border: 1px solid var(--line); border-radius: 14px; box-shadow: var(--shadow);
-    padding: 18px 18px 16px; display: flex; flex-direction: column; gap: 10px; position: relative;
-  }
-  .card.big { padding: 22px; border-top: 3px solid var(--c, var(--accent)); }
-  .card .issuer { display: flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); font-weight: 500; }
-  .card .tag { margin-left: auto; font-size: 11px; letter-spacing: .04em; text-transform: uppercase; color: var(--faint); }
-  .card h3 { margin: 0; font-size: 17px; line-height: 1.3; letter-spacing: -0.01em; }
-  .card.big h3 { font-size: 20px; }
-  .meta { font-size: 13px; color: var(--muted); display: flex; flex-wrap: wrap; gap: 4px 14px; margin-top: auto; }
-  .ok { color: var(--datacamp); }
-  .warn { color: var(--edx); }
-  .verify {
-    align-self: flex-start; font-size: 13px; font-weight: 600; text-decoration: none; color: var(--accent);
-    display: inline-flex; align-items: center; gap: 4px;
-  }
-  .verify:hover { text-decoration: underline; }
-  .card a.cover { position: absolute; inset: 0; border-radius: inherit; }
-  .card a.cover:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
-  .card .verify { position: relative; z-index: 1; }
-
-  details.topic {
-    background: var(--surface); border: 1px solid var(--line); border-radius: 12px; margin-bottom: 10px; box-shadow: var(--shadow);
-  }
-  details.topic > summary {
-    cursor: pointer; list-style: none; padding: 14px 18px; display: flex; align-items: center; gap: 10px; font-weight: 600;
-  }
-  details.topic > summary::-webkit-details-marker { display: none; }
-  details.topic > summary::before {
-    content: ""; width: 7px; height: 7px; border-right: 2px solid var(--muted); border-bottom: 2px solid var(--muted);
-    transform: rotate(-45deg); transition: transform .15s; margin-right: 4px;
-  }
-  details.topic[open] > summary::before { transform: rotate(45deg); }
-  details.topic > summary .count { color: var(--faint); font-weight: 500; font-size: 14px; margin-left: auto; font-variant-numeric: tabular-nums; }
-  details.topic ul { list-style: none; margin: 0; padding: 0 8px 8px; columns: 2 300px; column-gap: 8px; }
-  details.topic li { break-inside: avoid; }
-  details.topic li a {
-    display: flex; justify-content: space-between; gap: 12px; padding: 8px 10px; border-radius: 8px;
-    text-decoration: none; font-size: 15px;
-  }
-  details.topic li a:hover { background: var(--chip); }
-  details.topic li a span:last-child { color: var(--accent); font-size: 13px; white-space: nowrap; opacity: 0; }
-  details.topic li a:hover span:last-child, details.topic li a:focus-visible span:last-child { opacity: 1; }
-
-  .empty { color: var(--muted); padding: 24px 0; display: none; }
-  [hidden] { display: none !important; }
-
-  footer { margin-top: 56px; padding-top: 20px; border-top: 1px solid var(--line); color: var(--faint); font-size: 13px; }
-  .error { background: var(--surface); border: 1px solid var(--edx); border-radius: 12px; padding: 16px; margin-top: 24px; }
-
-  @media (max-width: 560px) {
-    .wrap { padding-top: 36px; }
-    details.topic li a span:last-child { opacity: 1; }
-  }
-  @media print {
-    .controls, .links { display: none; }
-    details.topic { break-inside: avoid; }
-    details.topic ul { display: block !important; }
-  }
 </style>
 </head>
 <body>
-<div class="wrap">
-  <header>
-    <h1 id="owner">Certifications</h1>
-    <p class="sub">Certifications and completed training, each linked to the issuer's own verification page.</p>
-    <ul class="stats" id="stats"></ul>
-    <div class="links" id="links"></div>
-  </header>
-
-  <div class="controls" role="search">
-    <input class="search" id="q" type="search" placeholder="Search credentials, e.g. Keras, Docker, AWS" aria-label="Search credentials">
-    <div class="chips" id="chips" aria-label="Filter by issuer"></div>
-  </div>
-
-  <main id="main"></main>
-  <p class="empty" id="empty">No credentials match that search.</p>
-
-  <footer>
-    Every credential links to the issuing organization's own verification page (Credly, NVIDIA Deep Learning Institute, DataCamp).
-    <span id="updated"></span>
-  </footer>
-</div>
+<h1 id="owner">Certifications</h1>
+<p class="muted" id="intro"></p>
+<main id="main"></main>
 
 <script>
-(async function () {
-  const $ = (s, el = document) => el.querySelector(s);
-  const h = (tag, attrs = {}, ...kids) => {
-    const el = document.createElement(tag);
-    for (const [k, v] of Object.entries(attrs)) {
-      if (v == null || v === false) continue;
-      if (k === "class") el.className = v; else if (k === "text") el.textContent = v; else el.setAttribute(k, v);
-    }
-    for (const kid of kids.flat()) if (kid != null) el.append(kid);
-    return el;
-  };
-  const fmt = iso => iso ? new Date(iso + "T00:00:00").toLocaleDateString("en-US", { month: "short", year: "numeric" }) : "";
-  const today = new Date().toISOString().slice(0, 10);
-
-  let data;
-  try {
-    const res = await fetch("certs.json", { cache: "no-cache" });
-    if (!res.ok) throw new Error(res.status);
-    data = await res.json();
-  } catch (e) {
-    $("#main").append(h("div", { class: "error", text: "Could not load certs.json. If you opened this file directly from disk, serve the folder instead (for example: python3 -m http.server)." }));
-    return;
-  }
-
+fetch("certs.json").then(r => r.json()).then(data => {
   const all = data.credentials;
-  const owner = data.owner || "Certifications";
-  $("#owner").textContent = owner;
-  document.title = owner + " · Certifications";
+  const main = document.getElementById("main");
+  document.getElementById("owner").textContent = data.owner;
+  document.title = data.owner + " – Certifications";
 
-  // Stats
-  const nCert = all.filter(c => c.type === "certification").length;
-  const nTrack = all.filter(c => c.type === "track").length;
-  const issuers = [...new Set(all.map(c => c.issuer))];
-  [[nCert, nCert === 1 ? "professional certification" : "professional certifications"], [nTrack, "DataCamp tracks"],
-   [all.length, "credentials in total"], [issuers.length, "issuers"]]
-    .forEach(([n, l]) => $("#stats").append(h("li", {}, h("b", { text: String(n) }), l)));
+  const links = Object.entries(data.profiles || {})
+    .map(([k, url]) => `<a href="${url}">${{ credly: "Credly", github: "GitHub", linkedin: "LinkedIn" }[k] || k}</a>`).join(" · ");
+  document.getElementById("intro").innerHTML = "Each item links to the issuer's verification page." + (links ? "<br>" + links : "");
 
-  // Profile links
-  const P = data.profiles || {};
-  const labels = { credly: "Credly profile", github: "GitHub", linkedin: "LinkedIn" };
-  for (const [k, url] of Object.entries(P)) $("#links").append(h("a", { href: url, target: "_blank", rel: "noopener", text: (labels[k] || k) + " ↗" }));
+  const esc = s => String(s).replace(/[&<>"]/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c]));
+  const date = iso => iso ? new Date(iso + "T00:00:00").toLocaleDateString("en-US", { month: "short", year: "numeric" }) : "";
+  const newest = (a, b) => (b.issued || "").localeCompare(a.issued || "");
 
-  // Rendering helpers
-  const byDateDesc = (a, b) => (b.issued || "").localeCompare(a.issued || "");
-  const issuerLine = (c, tag) => h("div", { class: "issuer" }, h("span", { class: "dot i-" + c.issuer }), c.issuer, tag ? h("span", { class: "tag", text: tag }) : null);
-  const verify = c => h("a", { class: "verify", href: c.url, target: "_blank", rel: "noopener", "aria-label": "Verify " + c.name + " (opens issuer page)" }, "Verify ↗");
+  const item = (c, showIssuer = true) => {
+    const bits = [];
+    if (showIssuer) bits.push(esc(c.issuer));
+    if (c.issued) bits.push(date(c.issued));
+    if (c.expires) bits.push("valid until " + date(c.expires));
+    return `<li><a href="${esc(c.url)}">${esc(c.name)}</a>${bits.length ? ` <span class="muted">— ${bits.join(", ")}</span>` : ""}</li>`;
+  };
+  const list = items => `<ul>${items.join("")}</ul>`;
 
-  function card(c, big) {
-    const meta = h("div", { class: "meta" });
-    if (c.issued) meta.append(h("span", { text: "Issued " + fmt(c.issued) }));
-    if (c.expires) {
-      const valid = c.expires >= today;
-      meta.append(h("span", { class: valid ? "ok" : "warn", text: (valid ? "Valid until " : "Expired ") + fmt(c.expires) }));
+  const certs = all.filter(c => c.type === "certification").sort(newest);
+  const other = all.filter(c => c.issuer !== "DataCamp" && c.type !== "certification").sort(newest);
+  const tracks = all.filter(c => c.issuer === "DataCamp" && c.type === "track").sort(newest);
+  const courses = all.filter(c => c.issuer === "DataCamp" && c.type === "course").sort((a, b) => a.order - b.order);
+
+  let html = "";
+  if (certs.length) html += `<h2>Certifications</h2>` + list(certs.map(c => item(c)));
+  if (other.length) html += `<h2>Training and courses</h2>` + list(other.map(c => item(c)));
+  if (tracks.length || courses.length) {
+    html += `<h2>DataCamp</h2>`;
+    if (tracks.length) html += `<h3>Tracks</h3>` + list(tracks.map(c => item(c, false)));
+    for (const t of data.topics || []) {
+      const group = courses.filter(c => c.topic === t);
+      if (group.length) html += `<h3>${esc(t)}</h3>` + list(group.map(c => item(c, false)));
     }
-    if (c.credential_id) meta.append(h("span", { text: "ID " + c.credential_id }));
-    const tag = c.type === "track" ? (c.track_kind || "track") : (c.type === "training" ? "training" : c.type === "course" ? "course" : null);
-    const el = h("article", { class: "card" + (big ? " big i-" + c.issuer : ""), "data-issuer": c.issuer, "data-text": (c.name + " " + c.issuer + " " + (c.topic || "")).toLowerCase() },
-      issuerLine(c, big ? null : tag), h("h3", { text: c.name }), meta, verify(c));
-    return el;
   }
-
-  function section(title, hint, items, big) {
-    if (!items.length) return null;
-    return h("section", {}, h("h2", { text: title }), hint ? h("p", { class: "hint", text: hint }) : null,
-      h("div", { class: "grid" }, items.map(c => card(c, big))));
-  }
-
-  const certs = all.filter(c => c.type === "certification").sort(byDateDesc);
-  const training = all.filter(c => c.type === "training" || (c.type === "course" && c.issuer !== "DataCamp")).sort(byDateDesc);
-  const tracks = all.filter(c => c.type === "track").sort((a, b) => (b.featured ? 1 : 0) - (a.featured ? 1 : 0) || byDateDesc(a, b));
-  const dcCourses = all.filter(c => c.issuer === "DataCamp" && c.type === "course").sort((a, b) => (a.order || 0) - (b.order || 0));
-
-  const main = $("#main");
-  [section("Professional certifications", "Proctored exams.", certs, true),
-   section("Training & courses", "NVIDIA Deep Learning Institute, AWS Academy, Coursera and edX.", training, false),
-   section("DataCamp tracks", "Multi-course programs.", tracks, false)
-  ].forEach(s => s && main.append(s));
-
-  if (dcCourses.length) {
-    const topics = data.topics || [...new Set(dcCourses.map(c => c.topic || "Other"))];
-    const sec = h("section", {}, h("h2", { text: "DataCamp courses" }),
-      h("p", { class: "hint", text: dcCourses.length + " completed courses, grouped by topic. Each links to its Statement of Accomplishment." }));
-    for (const t of topics) {
-      const items = dcCourses.filter(c => (c.topic || "Other") === t);
-      if (!items.length) continue;
-      const ul = h("ul", {}, items.map(c => h("li", { "data-issuer": c.issuer, "data-text": (c.name + " datacamp " + t).toLowerCase() },
-        h("a", { href: c.url, target: "_blank", rel: "noopener" }, h("span", { text: c.name }), h("span", { text: "Verify ↗" })))));
-      sec.append(h("details", { class: "topic", "data-topic": t }, h("summary", {}, h("span", { class: "dot i-DataCamp" }), t, h("span", { class: "count", text: String(items.length) })), ul));
-    }
-    main.append(sec);
-  }
-
-  // Filters
-  const chips = $("#chips");
-  let issuer = "All";
-  for (const name of ["All", ...issuers]) {
-    const n = name === "All" ? all.length : all.filter(c => c.issuer === name).length;
-    const b = h("button", { class: "chip", type: "button", "aria-pressed": String(name === "All"), "data-issuer": name },
-      name === "All" ? null : h("span", { class: "dot i-" + name }), name + " · " + n);
-    b.addEventListener("click", () => {
-      issuer = name;
-      chips.querySelectorAll(".chip").forEach(x => x.setAttribute("aria-pressed", String(x === b)));
-      apply();
-    });
-    chips.append(b);
-  }
-  const q = $("#q");
-  q.addEventListener("input", apply);
-
-  function apply() {
-    const term = q.value.trim().toLowerCase();
-    const active = term || issuer !== "All";
-    let shown = 0;
-    main.querySelectorAll("[data-text]").forEach(el => {
-      const ok = (issuer === "All" || el.dataset.issuer === issuer) && (!term || el.dataset.text.includes(term));
-      el.hidden = !ok; if (ok) shown++;
-    });
-    main.querySelectorAll("details.topic").forEach(d => {
-      const any = d.querySelector("li:not([hidden])");
-      d.hidden = !any;
-      if (active) d.open = !!any;
-    });
-    main.querySelectorAll("section").forEach(s => { s.hidden = !s.querySelector("[data-text]:not([hidden])"); });
-    $("#empty").style.display = shown ? "none" : "block";
-  }
-
-  if (data.updated) $("#updated").textContent = "Last updated " + fmt(data.updated) + ".";
-})();
+  main.innerHTML = html;
+}).catch(() => {
+  document.getElementById("main").textContent = "Could not load certs.json.";
+});
 </script>
 </body>
 </html>

@@ -25,9 +25,7 @@ Add one entry to the `credentials` list in [`certs.json`](certs.json) and push. 
 | `issuer` | `AWS`, `NVIDIA`, `DataCamp`, `Coursera`, `edX`, or any new name |
 | `issued` / `expires` | `YYYY-MM-DD` (optional) |
 | `topic` | DataCamp courses only: one of the names in `topics` |
-| `featured` | `true` to put a DataCamp track first |
 
-Also bump `updated` at the top of the file.
 
 ## Preview locally
 

@@ -1,6 +1,5 @@
 {
   "owner": "Enrique Alejandro Giottonini Herrera",
-  "updated": "2026-12-07",
   "profiles": {
     "credly": "https://www.credly.com/users/enrique-alejandro-giottonini-herrera.ba71ec2d/badges",
     "github": "https://github.com/enriquegiottonini"
@@ -22,8 +21,7 @@
       "type": "certification",
       "issued": "2026-07-02",
       "expires": "2029-07-02",
-      "url": "https://www.credly.com/badges/11e9df32-e356-42d8-8d84-926015f099b9",
-      "featured": true
+      "url": "https://www.credly.com/badges/11e9df32-e356-42d8-8d84-926015f099b9"
     },
     {
       "name": "AWS Certified Developer – Associate",
@@ -31,8 +29,7 @@
       "type": "certification",
       "issued": "2024-07-05",
       "expires": "2027-07-05",
-      "url": "https://www.credly.com/badges/e8c108e6-f890-4e25-876f-610c32b6992a",
-      "featured": true
+      "url": "https://www.credly.com/badges/e8c108e6-f890-4e25-876f-610c32b6992a"
     },
     {
       "name": "AWS Academy Graduate – Data Engineering",
@@ -84,8 +81,7 @@
       "type": "track",
       "track_kind": "career track",
       "issued": "2023-11-28",
-      "url": "https://www.datacamp.com/statement-of-accomplishment/track/7c187ae3dea86a7ee69121da6dc4c96eb7241644",
-      "featured": true
+      "url": "https://www.datacamp.com/statement-of-accomplishment/track/7c187ae3dea86a7ee69121da6dc4c96eb7241644"
     },
     {
       "name": "Data Visualization in Python",
