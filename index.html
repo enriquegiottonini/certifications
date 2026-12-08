@@ -18,6 +18,10 @@
   li { margin: 2px 0; }
   .muted { color: #666; }
   a { color: inherit; }
+  .badges { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 14px; margin: 8px 0 12px; }
+  .badges img { height: 88px; width: auto; display: block; }
+  .badges.small { gap: 4px 6px; }
+  .badges.small img { height: 46px; }
 </style>
 </head>
 <body>
@@ -47,7 +51,12 @@ fetch("certs.json").then(r => r.json()).then(data => {
     if (c.expires) bits.push("valid until " + date(c.expires));
     return `<li><a href="${esc(c.url)}">${esc(c.name)}</a>${bits.length ? ` <span class="muted">— ${bits.join(", ")}</span>` : ""}</li>`;
   };
-  const list = items => `<ul>${items.join("")}</ul>`;
+  const badges = (cs, small) => {
+    const imgs = cs.filter(c => c.image).map(c =>
+      `<a href="${esc(c.url)}" title="${esc(c.name)}"><img src="${esc(c.image)}" alt="${esc(c.name)} badge" loading="lazy"></a>`);
+    return imgs.length ? `<div class="badges${small ? " small" : ""}">${imgs.join("")}</div>` : "";
+  };
+  const block = (cs, showIssuer = true, small = false) => badges(cs, small) + `<ul>${cs.map(c => item(c, showIssuer)).join("")}</ul>`;
 
   const certs = all.filter(c => c.type === "certification").sort(newest);
   const other = all.filter(c => c.issuer !== "DataCamp" && c.type !== "certification").sort(newest);
@@ -55,14 +64,14 @@ fetch("certs.json").then(r => r.json()).then(data => {
   const courses = all.filter(c => c.issuer === "DataCamp" && c.type === "course").sort((a, b) => a.order - b.order);
 
   let html = "";
-  if (certs.length) html += `<h2>Certifications</h2>` + list(certs.map(c => item(c)));
-  if (other.length) html += `<h2>Training and courses</h2>` + list(other.map(c => item(c)));
+  if (certs.length) html += `<h2>Certifications</h2>` + block(certs);
+  if (other.length) html += `<h2>Training and courses</h2>` + block(other);
   if (tracks.length || courses.length) {
     html += `<h2>DataCamp</h2>`;
-    if (tracks.length) html += `<h3>Tracks</h3>` + list(tracks.map(c => item(c, false)));
+    if (tracks.length) html += `<h3>Tracks</h3>` + block(tracks, false);
     for (const t of data.topics || []) {
       const group = courses.filter(c => c.topic === t);
-      if (group.length) html += `<h3>${esc(t)}</h3>` + list(group.map(c => item(c, false)));
+      if (group.length) html += `<h3>${esc(t)}</h3>` + block(group, false, true);
     }
   }
   main.innerHTML = html;
